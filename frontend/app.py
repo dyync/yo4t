@@ -2015,6 +2015,7 @@ def change_tab(n):
 def create_app():
     with gr.Blocks() as app:
         image_output2 = gr.Image(value='dragon.png', label="Image", show_label=False)
+        video_output = gr.Video(value='napoli.mp4', label="Video", show_label=False)
     return app
 
 # Launch the app
